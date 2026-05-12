@@ -7,7 +7,7 @@ function mostrarContacto() {
 }
 
 function volverInicio() {
-    window.location.href = "parcial-1.html";
+    window.location.href = "index.html";
 }
 
 function irMapa() {
