@@ -1,0 +1,74 @@
+/* Estilos adicionales para paginas internas */
+
+.mapa {
+    border: solid black;
+    width: 750px;
+    text-align: center;
+    background-color: rgb(0, 51, 102);
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+    margin-left: 150px;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.edificios {
+    border: solid #C8A951;
+    width: 680px;
+    text-align: left;
+    background-color: rgb(0, 40, 90);
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 17px;
+    margin-left: 175px;
+    margin-top: 15px;
+    padding: 15px;
+}
+
+.edificios h3 {
+    color: #C8A951;
+}
+
+.beneficios {
+    border: solid #C8A951;
+    width: 680px;
+    text-align: left;
+    background-color: rgb(0, 40, 90);
+    color: white;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 17px;
+    margin-left: 175px;
+    margin-top: 10px;
+    padding: 12px;
+}
+
+.apps {
+    border: solid black;
+    width: 380px;
+    text-align: left;
+    background-color: rgb(0, 60, 120);
+    color: white;
+    display: inline-table;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 16px;
+    margin: 15px;
+    padding: 15px;
+    vertical-align: top;
+}
+
+.apps h3 {
+    color: #C8A951;
+    text-align: center;
+}
+
+.apps ol {
+    color: white;
+    font-size: 15px;
+}
+
+.apps li {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
